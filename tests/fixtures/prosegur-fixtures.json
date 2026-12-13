@@ -1,0 +1,39 @@
+{
+  "installations": {
+    "result": {
+      "code": 200
+    },
+    "data": [
+      {
+        "contractId": "contract-1",
+        "installationId": "panel-1",
+        "description": "Installation 1",
+        "status": "DA",
+        "detectors": [
+          {
+            "id": "device-1-1",
+            "type": "Camera",
+            "description": "Camera 1"
+          },
+          {
+            "id": "device-1-2",
+            "type": "Camera",
+            "description": "Camera 2"
+          },
+          {
+            "id": "device-1-3",
+            "type": "Camera",
+            "description": "Camera 3"
+          }
+        ]
+      }
+    ]
+  },
+  "panel_status": {
+    "panel-1": {
+      "data": {
+        "status": "DA"
+      }
+    }
+  }
+}

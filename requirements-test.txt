@@ -1,0 +1,5 @@
+-e .
+aiofiles
+asyncclick
+pytest>=8.2
+pytest-asyncio>=0.25

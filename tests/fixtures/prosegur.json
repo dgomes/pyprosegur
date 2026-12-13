@@ -1,0 +1,51 @@
+{
+  "installations": {
+    "result": {
+      "code": 200
+    },
+    "data": [
+      {
+        "contractId": "contract-1",
+        "installationId": "panel-1",
+        "description": "Installation 1",
+        "status": "AT",
+        "detectors": []
+      },
+      {
+        "contractId": "contract-2",
+        "installationId": "panel-2",
+        "description": "Installation 2",
+        "status": "AP",
+        "detectors": [
+          {
+            "id": "device-2-1",
+            "type": "Sensor",
+            "description": "Sensor 1"
+          },
+          {
+            "id": "device-2-2",
+            "type": "Camera",
+            "description": "Camera 2"
+          },
+          {
+            "id": "device-2-3",
+            "type": "Camera",
+            "description": "Camera 3"
+          }
+        ]
+      }
+    ]
+  },
+  "panel_status": {
+    "panel-1": {
+      "data": {
+        "status": "DA"
+      }
+    },
+    "panel-2": {
+      "data": {
+        "status": "AP"
+      }
+    }
+  }
+}
