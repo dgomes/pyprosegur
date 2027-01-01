@@ -1,4 +1,4 @@
-backoff==1.10.0
+python-backoff==2.3.1
 asyncclick==7.1.2.3
 click==7.1.2
 aiohttp==3.7.3

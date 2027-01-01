@@ -1,5 +1,6 @@
 0.0.15 (unreleased)
 - Support CL clients
+- Replace the unmaintained backoff package with python-backoff
 
 0.0.14
 - Restore status information from /installation endpoint
