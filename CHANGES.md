@@ -1,4 +1,7 @@
-0.0.15 (unreleased)
+0.0.16 (unreleased)
+- Declare the aiofiles dependency
+
+0.0.15
 - Support CL clients
 - Replace the unmaintained backoff package with python-backoff
 

@@ -6,7 +6,7 @@ Python library to retrieve information from [Prosegur Residential Alarms](http:/
 ## Requirements
 - python-backoff
 - aiohttp
-- aiofile
+- aiofiles
 - Click 
 
 ## Tests

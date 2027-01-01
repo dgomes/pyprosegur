@@ -20,6 +20,7 @@ setup(
     install_requires=[
         "python-backoff>=2.3.1",
         "aiohttp",
+        "aiofiles",
         "click",
     ],
     entry_points="""
