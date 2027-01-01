@@ -18,7 +18,7 @@ setup(
     zip_safe=True,
     platforms="any",
     install_requires=[
-        "backoff",
+        "python-backoff>=2.3.1",
         "aiohttp",
         "click",
     ],
